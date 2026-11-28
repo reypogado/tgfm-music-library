@@ -8,6 +8,9 @@ import 'pwa_install.dart';
 @JS('tgfmPwa')
 external _TgfmPwa? get _pwa;
 
+@JS('navigator.userAgent')
+external String get _userAgent;
+
 extension type _TgfmPwa._(JSObject _) implements JSObject {
   external bool canPrompt();
   external bool wasInstalled();
@@ -52,3 +55,5 @@ VoidCallback subscribePwaStatus(VoidCallback onChange) {
   final unsubscribe = pwa.subscribe(onChange.toJS);
   return () => unsubscribe.callAsFunction();
 }
+
+String browserUserAgent() => _userAgent;

@@ -55,3 +55,6 @@ Future<PwaInstallOutcome> promptPwaInstall() => impl.promptPwaInstall();
 /// that stops listening.
 VoidCallback subscribePwaStatus(VoidCallback onChange) =>
     impl.subscribePwaStatus(onChange);
+
+/// The browser's user agent; empty on native builds.
+String browserUserAgent() => impl.browserUserAgent();

@@ -10,3 +10,5 @@ Future<PwaInstallOutcome> promptPwaInstall() async =>
     PwaInstallOutcome.unavailable;
 
 VoidCallback subscribePwaStatus(VoidCallback onChange) => () {};
+
+String browserUserAgent() => '';
